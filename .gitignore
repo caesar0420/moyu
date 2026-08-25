@@ -1,0 +1,8 @@
+.env
+projects/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.wav
+*.mp4
+_git/
